@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "106698206653",
+    "project_id": "musify-musics",
+    "storage_bucket": "musify-musics.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:106698206653:android:6d59e0ffcd5673d2c836d4",
+        "android_client_info": {
+          "package_name": "com.example.musify_musics"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHjNX2GvQzg_jsBkrrnuAwVa2EDHL0PV0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
